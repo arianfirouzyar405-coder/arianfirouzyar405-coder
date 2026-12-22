@@ -1,40 +1,15 @@
-# Hi, I'm Arian 👋
+# Arian Firouzyar
 
-I'm a **software engineering student** based in Istanbul
+I’m a Software Engineering student at Istanbul Commerce University in Istanbul, Türkiye. I’m interested in how software can make everyday work easier, especially in manufacturing.
 
----
+## What I’m learning
 
-## 👨‍💻 About Me
+C is my main language at university. I’m practicing how to break programs into small functions, handle unexpected input and test edge cases. I’m also learning C++ and Python.
 
-- 🎓 Bachelor’s student in **Software Engineering**
-- 💡 Very interested in **C++**, **Python**, **AI** and **data science** 
+## Project
 
----
+**[CNC Path Generator](https://github.com/arianfirouzyar405-coder/CNC-path-generator) · C++**
 
-## 🛠 Tech & Tools
+My father described a problem from his CNC work, so I wrote a console program to explore how to generate a repeating path across three axes. The first prototype helped me see the gap between generating coordinates and solving the full workshop problem. My next step is to compare the output with an example of the path he actually needs.
 
-**Languages**
-- C++ (primary right now)
-- Python (learning and improving)
-
----
-
-## 🚀 What I’m Working On / Learning
-
-- Improving my **C++** and **Python** fundamentals
-- Building more **practical tools** 
-- Preparing for **English exams** and future **scholarship / study abroad** opportunities
-- Learning the basics of:
-  - Data structures & algorithms  
-  - AI / machine learning foundations  
-  - Clean code and best practices (readability, safety, validation)
-
----
-
-## 📫 Contact
-
-- You can reach me on GitHub or by email: `arianfirouzyar405@gmail.com`  
-
----
-
-Thanks for visiting my profile. I’m still at the beginning of my journey, but I’m **serious about learning**, building, and improving step by step.
+[Connect with me on LinkedIn](https://www.linkedin.com/in/arian-firouzyar-aa81553a0/)
